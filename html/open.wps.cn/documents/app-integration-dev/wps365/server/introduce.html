@@ -1,0 +1,141 @@
+<div class="markdown-body text-kd-md vp-doc relative" data-markdown-rendered="true"><h1 id="product-introduction"><a href="#product-introduction" class="header-anchor"></a>Product Introduction</h1>
+<h2 id="overview"><a href="#overview" class="header-anchor"></a>Overview</h2>
+<p>WPS365The product serves as a new productivity platform for office environments, comprehensive for one-stopAIoffice scenarios, aiming to help enterprises or organizations improve productivity.WPS365Composed ofWPS Office、WPS AIEnterprise Edition,WPScollaboration suites, including cloud documents, AirPage, messaging and conversations, email, to-do, calendar, meetings,OFFICEclient applications, and other business domains.<a href="https://365.wps.cn/" target="_blank" rel="noopener noreferrer">Click here to learn moreWPS365</a></p>
+<p>Within enterprises or organizations, besidesWPS 365there are usually otherITsystems such asOA、CRM、ERPvarious industry-specific systems within the organization. These systems, along withWPS365collectively bear the responsibility of digital operation for the organization, and therefore typically need to<strong>integrate, coordinate</strong>to provide employees with a better daily usage experience and further advance digital transformation for the enterprise or organization.</p>
+<p>WPS365The application targets these scenarios, with each business domain offering extensive server-sideWPS 365 OpenAPIclient applications,JSAPIcallback events, etc., providing otherITsystems withWPS 365business within.</p>
+<h2 id="common-business-domains"><a href="#common-business-domains" class="header-anchor"></a>common business domains</h2>
+<p>WPS365has nearly20business domains. Below introduces several typical business domains and their open capabilities.</p>
+<p><strong>Contacts</strong></p>
+<p>refers to the WPS365 account system, with an enterprise address book including departments, users, user groups, etc. On the address book side, WPS365 offers rich management capabilities for querying, creating, deleting, updating, and moving departments/users, enabling synchronization of the WPS365 account system with existing enterprise account systems, single sign-on scenarios, etc. It also provides change events for departments/users, allowing third-party systems to subscribe and monitor WPS365 account status changes.</p>
+<p>~Frequently UsedAPIList</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>APIName</th><th>Description</th><th>Permission Request</th><th>Request Path</th></tr></thead><tbody><tr><td><a href="/documents/app-integration-dev/wps365/server/address-book/dept/create-dept" data-discover="true">Create Department</a></td><td>Create New Department Under Enterprise</td><td>Query and Manage Contacts Information (App Authorization)</td><td><a href="/documents/app-integration-dev/wps365/server/address-book/dept/create-dept" data-discover="true">https://openapi.wps.cn/v7/depts/create</a></td></tr><tr><td><a href="/documents/app-integration-dev/wps365/server/address-book/user/create-user" data-discover="true">Create User</a></td><td>Create New User Under a Specific Department</td><td>Query and Manage Contacts Information (App Authorization)</td><td><a href="/documents/app-integration-dev/wps365/server/address-book/user/create-user" data-discover="true">https://openapi.wps.cn/v7/users/create</a></td></tr><tr><td><a href="/documents/app-integration-dev/wps365/server/address-book/user/join-dept" data-discover="true">Add User to Department</a></td><td>Move User to Specific Department</td><td>Query and Manage Contacts Information (App Authorization)</td><td><a href="/documents/app-integration-dev/wps365/server/address-book/user/join-dept" data-discover="true">https://openapi.wps.cn/v7/depts/{dept_id}/members/{user_id}/create</a></td></tr><tr><td><a href="/documents/app-integration-dev/wps365/server/address-book/user/get-dept-user" data-discover="true">Query User List Under Department</a></td><td>Query All Users' Information Under Specific Department</td><td>Query and Manage Contacts Information (App Authorization)<br>Query Contacts Information (App Authorization)</td><td><a href="/documents/app-integration-dev/wps365/server/address-book/user/get-dept-user" data-discover="true">https://openapi.wps.cn/v7/depts/{dept_id}/members</a></td></tr></tbody></table>
+<p><a href="/documents/app-integration-dev/wps365/server/address-book/company/get-company-info" data-discover="true">Click Here to See MoreAPI</a></p>
+<p><strong>Cloud Documents</strong></p>
+<p>It refers toWPS365Online document management capabilities, cloud documents can be stored in different folders under personal space and team space. Cloud documents offer file (folder) creation management, file upload and download, file sharing, file permission management, and full lifecycle management capabilities. Enterprises can integrate third-party systems with cloud documents, such as automatically saving attachments from the email system to cloud documents orOAuploading files directly from the cloud documents in the system.</p>
+<p>~Frequently UsedAPIList</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>APIName</th><th>Description</th><th>Permission Request</th><th>Request Path</th></tr></thead><tbody><tr><td><a href="/documents/app-integration-dev/wps365/server/yundoc/drive/create-drive" data-discover="true">Create Drive</a></td><td>Create New Enterprise Team, Team Files are Stored in Drive</td><td>Manage Drive (App Authorization)<br>Manage Drive (User Authorization)</td><td><a href="/documents/app-integration-dev/wps365/server/yundoc/drive/create-drive" data-discover="true">https://openapi.wps.cn/v7/drives/create</a></td></tr><tr><td><a href="/documents/app-integration-dev/wps365/server/yundoc/file/create-file" data-discover="true">Create File (Folder)</a></td><td>Create File or Folder Under Specific Drive</td><td>Query and Manage Files (App Authorization)<br>Query and Manage Files (User Authorization)</td><td><a href="/documents/app-integration-dev/wps365/server/yundoc/file/create-file" data-discover="true">https://openapi.wps.cn/v7/drives/{drive_id}/files/{parent_id}/create</a></td></tr><tr><td><a href="/documents/app-integration-dev/wps365/server/yundoc/file/get-file-download" data-discover="true">Retrieve File Download Info</a></td><td>Get File Download Link</td><td>Query and Manage Files (App Authorization)<br>Query File (App Authorization)<br>Query and Manage Files (User Authorization)<br>Search File (User Authorization)</td><td><a href="/documents/app-integration-dev/wps365/server/yundoc/file/get-file-download" data-discover="true">https://openapi.wps.cn/v7/drives/{drive_id}/files/{file_id}/download</a></td></tr><tr><td><a href="/documents/app-integration-dev/wps365/server/yundoc/file-transfer/get-upload-file" data-discover="true">Request File Upload Information</a></td><td>The First Step of the Three-Step File Upload Process</td><td>Query and Manage Files (App Authorization)<br>Query and Manage Files (User Authorization)</td><td><a href="/documents/app-integration-dev/wps365/server/yundoc/file-transfer/get-upload-file" data-discover="true">https://openapi.wps.cn/v7/drives/{drive_id}/files/{parent_id}/request_upload</a></td></tr></tbody></table>
+<p><a href="/documents/app-integration-dev/wps365/server/yundoc/introduce" data-discover="true">Click Here to See MoreAPI</a></p>
+<p><strong>Messages and Conversations</strong></p>
+<p>Based onWPSInstant Messaging Provided by WPS Teams,WPS365Opened capabilities for group chat management, sending messages, querying messages, etc., allowing enterprises to leverage these capabilities to establish more timely and efficient communication channels for various businesses. For example, in a ticketing system, you can connect to the group chat management interface and automatically create relevant group chats based on ticket automation.,WPSCollaboration also provides the capability of bots, which can be used to automatically push messages to users, such as email notifications and department announcements.</p>
+<p>~Frequently UsedAPIList</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th style="text-align: left;"></th><th style="text-align: left;"></th><th style="text-align: left;"></th><th style="text-align: left;"></th></tr></thead><tbody><tr><td style="text-align: left;"><strong>APIName</strong></td><td style="text-align: left;"><strong>Description</strong></td><td style="text-align: left;"><strong>Permission Request</strong></td><td style="text-align: left;"><strong>Request Path</strong></td></tr><tr><td style="text-align: left;"><a href="/documents/app-integration-dev/wps365/server/im/message/single-create-msg" data-discover="true">Send messages</a></td><td style="text-align: left;">Application ApprovedWPSSend Message to User or Session in WPS Teams</td><td style="text-align: left;">Query and Manage Session Messages (App Authorization)</td><td style="text-align: left;"><a href="/documents/app-integration-dev/wps365/server/im/message/single-create-msg" data-discover="true">https://openapi.wps.cn/v7/messages/create</a></td></tr><tr><td style="text-align: left;"><a href="/documents/app-integration-dev/wps365/server/im/chat/create-chat" data-discover="true">Create Session</a></td><td style="text-align: left;">Create Private Chat or Group Chat Session</td><td style="text-align: left;">Query and Manage Sessions (App Authorization)</td><td style="text-align: left;"><a href="/documents/app-integration-dev/wps365/server/im/chat/create-chat" data-discover="true">https://openapi.wps.cn/v7/chats/create</a></td></tr><tr><td style="text-align: left;"><a href="/documents/app-integration-dev/wps365/server/im/chat/batch-get-chat-member" data-discover="true">Bulk Add Team Members</a></td><td style="text-align: left;">Add New Member to a Group Chat</td><td style="text-align: left;">Query and Manage Sessions (App Authorization)</td><td style="text-align: left;"><a href="/documents/app-integration-dev/wps365/server/im/chat/batch-get-chat-member" data-discover="true">https://openapi.wps.cn/v7/chats/%7Bchat_id%7D/members/batch_create</a></td></tr><tr><td style="text-align: left;"><a href="/documents/app-integration-dev/wps365/server/im/dept-chat/create-dept-chat" data-discover="true">Create Department Group</a></td><td style="text-align: left;">Create Group Based on Department, Members Automatically Updated According to Department</td><td style="text-align: left;">Read/Write Department Group (App Authorization)</td><td style="text-align: left;"><a href="/documents/app-integration-dev/wps365/server/im/dept-chat/create-dept-chat" data-discover="true">https://openapi.wps.cn/v7/chats/create_dept_chat</a></td></tr></tbody></table>
+<p><a href="/documents/app-integration-dev/wps365/server/im/message/message-content-description" data-discover="true">Click Here to See MoreAPI</a></p>
+<p><strong>Workplace</strong></p>
+<p>Based onWPSThe workspace management capabilities provided by Teams allow enterprises to integrate internal systems intoWPSCollaboration Workspace: Use the workspace as an office portal. Employees can open all third-party systems directly within the workspace for more efficient daily work.</p>
+<p><strong>Client</strong></p>
+<p>Based onWPS OfficeClientWPS Provided by WPS Teams ClientJSAPIWith front-end capabilities such asWPS OfficeEmbed Add-ins, or Add Macro Events to Docs, Presentation, Spreadsheet Components.</p>
+<p><a href="https://open.wps.cn/documents/dynamic.html?link=/app-integration-dev/wps365/client/wpsoffice/wps-integration-mode/wps-client-dev-introduction.html" target="_blank" rel="noopener noreferrer">Click Here to See MoreAPI</a></p>
+<h2 id="usage"><a href="#usage" class="header-anchor"></a>Usage</h2>
+<p>Approve<a href="https://open.wps.cn/developer/home" target="_blank" rel="noopener noreferrer">Developer Console</a>Create an app to make API calls using the app identity.WPS365Open Various Interfaces</p>
+<p>View detailed usage instructions<a href="https://open.wps.cn/documents/app-integration-dev/guide/self-app/summary.html" target="_blank" rel="noopener noreferrer">Overview of Custom App</a></p><div class="flex justify-end mt-2"></div></div>

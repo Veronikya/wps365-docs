@@ -1,0 +1,1045 @@
+[
+  {
+    "title": "产品简介",
+    "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/introduce",
+    "children": []
+  },
+  {
+    "title": "API调用说明",
+    "href": null,
+    "children": [
+      {
+        "title": "调用流程",
+        "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/api-description/flow",
+        "children": []
+      },
+      {
+        "title": "通用参数",
+        "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/api-description/noun-description",
+        "children": []
+      },
+      {
+        "title": "签名说明",
+        "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/api-description/signature-description",
+        "children": []
+      },
+      {
+        "title": "签名说明（WPS-3）",
+        "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/api-description/signature-description-wps-3",
+        "children": []
+      },
+      {
+        "title": "通用错误码",
+        "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/api-description/errorcode",
+        "children": []
+      },
+      {
+        "title": "ID转换",
+        "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/api-description/id-convert",
+        "children": []
+      }
+    ]
+  },
+  {
+    "title": "认证与授权",
+    "href": null,
+    "children": [
+      {
+        "title": "认证与授权概述",
+        "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/certification-authorization/summary",
+        "children": []
+      },
+      {
+        "title": "用户授权",
+        "href": null,
+        "children": [
+          {
+            "title": "用户授权流程",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/certification-authorization/user-authorization/flow",
+            "children": []
+          },
+          {
+            "title": "获取用户信息",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/certification-authorization/user-authorization/user-info",
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": "应用授权",
+        "href": null,
+        "children": [
+          {
+            "title": "企业自建应用授权流程",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/certification-authorization/app-authorization/self-authorization-flow",
+            "children": []
+          },
+          {
+            "title": "第三方企业应用授权流程",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/certification-authorization/app-authorization/isv-authorization-flow",
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": "获取访问凭证",
+        "href": null,
+        "children": [
+          {
+            "title": "获取用户access_token",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/certification-authorization/get-token/get-user-access-token",
+            "children": []
+          },
+          {
+            "title": "刷新用户access_token",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/certification-authorization/get-token/refresh-user-access-token",
+            "children": []
+          },
+          {
+            "title": "自建应用获取租户的access_token",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/certification-authorization/get-token/selfapp-tenant-access-token",
+            "children": []
+          },
+          {
+            "title": "三方应用获取应用的access_token",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/certification-authorization/get-token/isvapp-app-access-token",
+            "children": []
+          },
+          {
+            "title": "三方应用获取租户的access_token",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/certification-authorization/get-token/isvapp-tenant-access-token",
+            "children": []
+          },
+          {
+            "title": "推送app_ticket",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/certification-authorization/get-token/push-app-ticket",
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": "登录态管理",
+        "href": null,
+        "children": [
+          {
+            "title": "用户登出",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/certification-authorization/session-management/user-logout",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "事件订阅",
+    "href": null,
+    "children": []
+  },
+  {
+    "title": "回调订阅",
+    "href": null,
+    "children": []
+  },
+  {
+    "title": "通讯录",
+    "href": null,
+    "children": []
+  },
+  {
+    "title": "云文档",
+    "href": null,
+    "children": [
+      {
+        "title": "云文档业务域概述",
+        "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/introduce",
+        "children": []
+      },
+      {
+        "title": "文件异步任务",
+        "href": null,
+        "children": [
+          {
+            "title": "获取异步任务信息",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-task/get-file-task",
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": "云盘",
+        "href": null,
+        "children": [
+          {
+            "title": "新建驱动盘",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/drive/create-drive",
+            "children": []
+          },
+          {
+            "title": "获取盘列表",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/drive/get-drive-list",
+            "children": []
+          },
+          {
+            "title": "获取盘信息",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/drive/get-drive",
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": "文件（夹）",
+        "href": null,
+        "children": [
+          {
+            "title": "新建文件（夹）",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file/create-file",
+            "children": []
+          },
+          {
+            "title": "获取子文件列表",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file/get-file-list",
+            "children": []
+          },
+          {
+            "title": "获取文件信息",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file/get-file-info",
+            "children": []
+          },
+          {
+            "title": "批量获取文件信息",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file/batch-get-file-info",
+            "children": []
+          },
+          {
+            "title": "修改文件元数据信息",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file/update-file",
+            "children": []
+          },
+          {
+            "title": "删除文件",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file/delete-file",
+            "children": []
+          },
+          {
+            "title": "重命名文件（夹）",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file/rename-file",
+            "children": []
+          },
+          {
+            "title": "检查文件名是否已存在",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file/check-file-exist",
+            "children": []
+          },
+          {
+            "title": "批量复制文件（夹）",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file/batch-copy-file",
+            "children": []
+          },
+          {
+            "title": "批量移动文件（夹）",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file/batch-remove-file",
+            "children": []
+          },
+          {
+            "title": "获取文件下载信息",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file/get-file-download",
+            "children": []
+          },
+          {
+            "title": "获取文件路径",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file/get-file-path",
+            "children": []
+          },
+          {
+            "title": "文档内容抽取",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file/get-file-content",
+            "children": []
+          },
+          {
+            "title": "文件搜索",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file/search-file",
+            "children": []
+          },
+          {
+            "title": "批量删除文件(夹)",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file/batch-delete-files-folders",
+            "children": []
+          },
+          {
+            "title": "批量文件下载",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file/batch-download-files",
+            "children": []
+          },
+          {
+            "title": "根据drive_id和file_id获取文件信息",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file/get-file-info-by-id",
+            "children": []
+          },
+          {
+            "title": "获取指定文件版本下载地址",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file/get-version-download-url",
+            "children": []
+          },
+          {
+            "title": "文件另存为",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file/save-as-file",
+            "children": []
+          },
+          {
+            "title": "转让文件拥有者",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file/transfer-file",
+            "children": []
+          },
+          {
+            "title": "查询驱动盘AI搜索状态",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file/query-ai-search-drive-status",
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": "文件版本",
+        "href": null,
+        "children": [
+          {
+            "title": "获取文件版本列表",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-version/get-version-list",
+            "children": []
+          },
+          {
+            "title": "获取文件版本信息",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-version/get-version",
+            "children": []
+          },
+          {
+            "title": "更新文件版本信息",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-version/update-version",
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": "文件传输",
+        "href": null,
+        "children": [
+          {
+            "title": "请求文件上传信息",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-transfer/get-upload-file",
+            "children": []
+          },
+          {
+            "title": "上传实体文件",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-transfer/upload-file",
+            "children": []
+          },
+          {
+            "title": "提交文件上传完成",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-transfer/complete-upload-file",
+            "children": []
+          },
+          {
+            "title": "分块上传任务初始化",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-transfer/init-multipart-upload-task",
+            "children": []
+          },
+          {
+            "title": "文件秒传",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-transfer/rapid-upload",
+            "children": []
+          },
+          {
+            "title": "中止分块上传任务",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-transfer/abort-multipart-upload-task",
+            "children": []
+          },
+          {
+            "title": "提交分块上传任务",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-transfer/commit-multipart-upload-task",
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": "文件常用",
+        "href": null,
+        "children": [
+          {
+            "title": "获取常用列表",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-frequent/get-frequent-list",
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": "文件分享",
+        "href": null,
+        "children": [
+          {
+            "title": "开启文件分享",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-link/open-link",
+            "children": []
+          },
+          {
+            "title": "获取分享链接信息",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-link/get-link-info",
+            "children": []
+          },
+          {
+            "title": "修改分享链接属性",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-link/update-link",
+            "children": []
+          },
+          {
+            "title": "取消文件分享",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-link/close-link",
+            "children": []
+          },
+          {
+            "title": "获取接收的分享链接列表",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-link/get-recv-link-list",
+            "children": []
+          },
+          {
+            "title": "获取发送的分享链接列表",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-link/get-send-link-list",
+            "children": []
+          },
+          {
+            "title": "开启文件盘分享",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-link/open-drive-link",
+            "children": []
+          },
+          {
+            "title": "取消文件盘分享",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-link/close-drive-link",
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": "文件权限",
+        "href": null,
+        "children": [
+          {
+            "title": "新建文档权限角色",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-permission/create-role",
+            "children": []
+          },
+          {
+            "title": "更新文档权限角色",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-permission/update-role",
+            "children": []
+          },
+          {
+            "title": "删除文档权限角色",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-permission/delete-role",
+            "children": []
+          },
+          {
+            "title": "获取文档权限角色列表",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-permission/roles",
+            "children": []
+          },
+          {
+            "title": "列举文件权限列表",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-permission/list-file-permissions",
+            "children": []
+          },
+          {
+            "title": "批量授权（单个文件）",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-permission/batch-create-fail-permissions",
+            "children": []
+          },
+          {
+            "title": "批量移除授权（单个文件）",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-permission/batch-delete-fail-permissions",
+            "children": []
+          },
+          {
+            "title": "盘批量授权",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-permission/batch-create-drive-permissions",
+            "children": []
+          },
+          {
+            "title": "盘批量移除授权",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-permission/batch-delete-drive-permissions",
+            "children": []
+          },
+          {
+            "title": "获取用户的文件操作权限",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-permission/get-user-file-permissions",
+            "children": []
+          },
+          {
+            "title": "获取文件权限配置项",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-permission/get-permission-settings",
+            "children": []
+          },
+          {
+            "title": "设置文件权限配置项",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-permission/post-permission-settings",
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": "回收站管理",
+        "href": null,
+        "children": [
+          {
+            "title": "获取回收站文件列表",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/recycle-bin-management/list-files",
+            "children": []
+          },
+          {
+            "title": "获取回收站文件信息",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/recycle-bin-management/get-file-meta",
+            "children": []
+          },
+          {
+            "title": "还原回收站文件",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/recycle-bin-management/restore-file",
+            "children": []
+          },
+          {
+            "title": "批量还原回收站文件",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/recycle-bin-management/batch-restore-files",
+            "children": []
+          },
+          {
+            "title": "删除一级回收站文件",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/recycle-bin-management/delete-file",
+            "children": []
+          },
+          {
+            "title": "一级回收站批量文件删除",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/recycle-bin-management/batch-delete-files",
+            "children": []
+          },
+          {
+            "title": "清空回收站文件",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/recycle-bin-management/clear-files",
+            "children": []
+          },
+          {
+            "title": "二级回收站单文件删除",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/recycle-bin-management/delete-second-deleted-file",
+            "children": []
+          },
+          {
+            "title": "二级回收站批量文件删除",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/recycle-bin-management/batch-delete-second-deleted-files",
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": "团队文档库",
+        "href": null,
+        "children": [
+          {
+            "title": "获取团队文档库列表",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/teams-doclib/get-doclib-list",
+            "children": []
+          },
+          {
+            "title": "获取文档库信息",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/teams-doclib/get-doclib",
+            "children": []
+          },
+          {
+            "title": "创建团队文档库",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/teams-doclib/create-doclib",
+            "children": []
+          },
+          {
+            "title": "删除团队文档库",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/teams-doclib/delete-doclib",
+            "children": []
+          },
+          {
+            "title": "搜索团队文档库",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/teams-doclib/search-doclib",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "通用文档处理",
+    "href": null,
+    "children": []
+  },
+  {
+    "title": "协作文件",
+    "href": null,
+    "children": []
+  },
+  {
+    "title": "智能表格",
+    "href": null,
+    "children": []
+  },
+  {
+    "title": "传统表格",
+    "href": null,
+    "children": []
+  },
+  {
+    "title": "多维表格",
+    "href": null,
+    "children": [
+      {
+        "title": "多维表格参数说明",
+        "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/parameters-description",
+        "children": []
+      },
+      {
+        "title": "获取Schema",
+        "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/get-schema",
+        "children": []
+      },
+      {
+        "title": "工作表",
+        "href": null,
+        "children": [
+          {
+            "title": "创建工作表",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/sheets/create-sheet",
+            "children": []
+          },
+          {
+            "title": "批量创建工作表",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/sheets/batch-create-sheet",
+            "children": []
+          },
+          {
+            "title": "更新工作表",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/sheets/update-sheet",
+            "children": []
+          },
+          {
+            "title": "删除工作表",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/sheets/delete-sheet",
+            "children": []
+          },
+          {
+            "title": "批量删除工作表",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/sheets/batch-delete-sheet",
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": "视图",
+        "href": null,
+        "children": [
+          {
+            "title": "创建视图",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/views/create-view",
+            "children": []
+          },
+          {
+            "title": "更新视图",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/views/update-view",
+            "children": []
+          },
+          {
+            "title": "删除视图",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/views/delete-view",
+            "children": []
+          },
+          {
+            "title": "列出视图",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/views/list-view",
+            "children": []
+          },
+          {
+            "title": "获取视图",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/views/get-view",
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": "分享视图",
+        "href": null,
+        "children": [
+          {
+            "title": "打开分享视图",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/share-views/enable-share",
+            "children": []
+          },
+          {
+            "title": "关闭分享视图",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/share-views/disable-share",
+            "children": []
+          },
+          {
+            "title": "查询视图是否开启分享",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/share-views/get-status",
+            "children": []
+          },
+          {
+            "title": "查询分享链接信息",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/share-views/get-link-info",
+            "children": []
+          },
+          {
+            "title": "修改分享权限",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/share-views/update-permission",
+            "children": []
+          },
+          {
+            "title": "查询表单视图是否可以重复提交",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/share-views/get-repeatable",
+            "children": []
+          },
+          {
+            "title": "设置表单视图是否可以重复提交",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/share-views/set-repeatable",
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": "仪表盘",
+        "href": null,
+        "children": [
+          {
+            "title": "列出仪表盘",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/dashboards/list-dashboard",
+            "children": []
+          },
+          {
+            "title": "复制仪表盘",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/dashboards/copy-dashboard",
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": "表单",
+        "href": null,
+        "children": [
+          {
+            "title": "获取表单元数据",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/forms/get-meta",
+            "children": []
+          },
+          {
+            "title": "更新表单元数据",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/forms/update-meta",
+            "children": []
+          },
+          {
+            "title": "列出表单问题",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/forms/list-fields",
+            "children": []
+          },
+          {
+            "title": "更新表单问题",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/forms/update-fields",
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": "记录",
+        "href": null,
+        "children": [
+          {
+            "title": "列举记录",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/records/list-record",
+            "children": []
+          },
+          {
+            "title": "按页列举记录",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/records/list-record-by-page",
+            "children": []
+          },
+          {
+            "title": "检索记录",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/records/search-record",
+            "children": []
+          },
+          {
+            "title": "检索多条记录",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/records/create-view",
+            "children": []
+          },
+          {
+            "title": "创建记录",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/records/create-record",
+            "children": []
+          },
+          {
+            "title": "更新记录",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/records/update-record",
+            "children": []
+          },
+          {
+            "title": "删除记录",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/records/delete-record",
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": "父子记录",
+        "href": null,
+        "children": [
+          {
+            "title": "绑定父子记录",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/parent/bind-parent",
+            "children": []
+          },
+          {
+            "title": "解绑父子记录",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/parent/unbind-parent",
+            "children": []
+          },
+          {
+            "title": "查询子记录",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/parent/list-child",
+            "children": []
+          },
+          {
+            "title": "启用父子关系（仅对前端生效）",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/parent/enable-parent",
+            "children": []
+          },
+          {
+            "title": "禁用父子关系（仅对前端生效）",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/parent/disable-parent",
+            "children": []
+          },
+          {
+            "title": "查询父子关系是否禁用（仅对前端生效）",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/parent/parent-status",
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": "字段",
+        "href": null,
+        "children": [
+          {
+            "title": "创建字段",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/fields/create-field",
+            "children": []
+          },
+          {
+            "title": "更新字段",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/fields/update-field",
+            "children": []
+          },
+          {
+            "title": "删除字段",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/fields/delete-field",
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": "高级权限",
+        "href": null,
+        "children": [
+          {
+            "title": "新增自定义角色",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/content-permission/create-permission",
+            "children": []
+          },
+          {
+            "title": "删除自定义角色",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/content-permission/delete-permission",
+            "children": []
+          },
+          {
+            "title": "更新自定义角色",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/content-permission/update-permission",
+            "children": []
+          },
+          {
+            "title": "获取异步任务结果",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/content-permission/get-task",
+            "children": []
+          },
+          {
+            "title": "列举自定义角色",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/content-permission/list-permission",
+            "children": []
+          },
+          {
+            "title": "批量添加成员",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/content-permission/add-subjects",
+            "children": []
+          },
+          {
+            "title": "批量删除成员",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/content-permission/remove-subjects",
+            "children": []
+          },
+          {
+            "title": "批量更改成员权限",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/content-permission/change-subjects",
+            "children": []
+          },
+          {
+            "title": "列举成员",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/content-permission/list-subjects",
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": "webhook",
+        "href": null,
+        "children": [
+          {
+            "title": "创建webhook",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/webhook/create-webhook",
+            "children": []
+          },
+          {
+            "title": "删除webhook",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/webhook/delete-webhook",
+            "children": []
+          },
+          {
+            "title": "列举webhook",
+            "href": "https://open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/webhook/list-webhook",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "自动化流程",
+    "href": null,
+    "children": []
+  },
+  {
+    "title": "用户组",
+    "href": null,
+    "children": []
+  },
+  {
+    "title": "消息与会话",
+    "href": null,
+    "children": []
+  },
+  {
+    "title": "邮箱",
+    "href": null,
+    "children": []
+  },
+  {
+    "title": "待办",
+    "href": null,
+    "children": []
+  },
+  {
+    "title": "审批",
+    "href": null,
+    "children": []
+  },
+  {
+    "title": "公告",
+    "href": null,
+    "children": []
+  },
+  {
+    "title": "日历",
+    "href": null,
+    "children": []
+  },
+  {
+    "title": "会议室",
+    "href": null,
+    "children": []
+  },
+  {
+    "title": "应用信息",
+    "href": null,
+    "children": []
+  },
+  {
+    "title": "权益",
+    "href": null,
+    "children": []
+  },
+  {
+    "title": "会议",
+    "href": null,
+    "children": []
+  },
+  {
+    "title": "低代码",
+    "href": null,
+    "children": []
+  },
+  {
+    "title": "打卡",
+    "href": null,
+    "children": []
+  },
+  {
+    "title": "工作台",
+    "href": null,
+    "children": []
+  },
+  {
+    "title": "智能文档库",
+    "href": null,
+    "children": []
+  },
+  {
+    "title": "知识库",
+    "href": null,
+    "children": []
+  },
+  {
+    "title": "数字员工",
+    "href": null,
+    "children": []
+  },
+  {
+    "title": "智能文档",
+    "href": null,
+    "children": []
+  },
+  {
+    "title": "WPS协作客户端",
+    "href": null,
+    "children": []
+  },
+  {
+    "title": "订阅号",
+    "href": null,
+    "children": []
+  },
+  {
+    "title": "企业信息",
+    "href": null,
+    "children": []
+  },
+  {
+    "title": "安全管控",
+    "href": null,
+    "children": []
+  },
+  {
+    "title": "图像处理",
+    "href": null,
+    "children": []
+  },
+  {
+    "title": "AIPPT",
+    "href": null,
+    "children": []
+  }
+]

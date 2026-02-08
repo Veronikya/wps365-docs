@@ -1,0 +1,160 @@
+<div class="markdown-body text-kd-md vp-doc relative" data-markdown-rendered="true"><h1 id="refresh-user-access_token"><a href="#refresh-user-access_token" class="header-anchor"></a>Refresh User access_token</h1>
+<h2 id="request-description"><a href="#request-description" class="header-anchor"></a>Request Description</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th style="text-align: left;"><strong>Request Address</strong></th><th style="text-align: left;"><strong><a href="https://openapi.wps.cn/oauth2/token" target="_blank" rel="noopener noreferrer">https://openapi.wps.cn/oauth2/token</a></strong></th></tr></thead><tbody><tr><td style="text-align: left;"><strong>Request Method</strong></td><td style="text-align: left;">POST</td></tr><tr><td style="text-align: left;"><strong>Permission Required</strong></td><td style="text-align: left;">None</td></tr></tbody></table>
+<h2 id="request-header"><a href="#request-header" class="header-anchor"></a>Request Header</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th style="text-align: left;"><strong>Header Name</strong></th><th style="text-align: left;"><strong>Parameter Type</strong></th><th style="text-align: left;"><strong>Required</strong></th><th style="text-align: left;"><strong>Description</strong></th></tr></thead><tbody><tr><td style="text-align: left;">Content-Type</td><td style="text-align: left;">string</td><td style="text-align: left;">Yes</td><td style="text-align: left;">Use:<code class="inline-code">application/x-www-form-urlencoded</code></td></tr></tbody></table>
+<h2 id="request-bodybody"><a href="#request-bodybody" class="header-anchor"></a>Request BodyBody)</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th style="text-align: left;"><strong>Name</strong></th><th style="text-align: left;"><strong>Parameter Type</strong></th><th style="text-align: left;"><strong>Required</strong></th><th style="text-align: left;"><strong>Description</strong></th></tr></thead><tbody><tr><td style="text-align: left;">grant_type</td><td style="text-align: left;">string</td><td style="text-align: left;">Yes</td><td style="text-align: left;">License Type, Use:<code class="inline-code">refresh_token</code></td></tr><tr><td style="text-align: left;">refresh_token</td><td style="text-align: left;">string</td><td style="text-align: left;">Yes</td><td style="text-align: left;">refresh_token The value</td></tr><tr><td style="text-align: left;">client_id</td><td style="text-align: left;">string</td><td style="text-align: left;">Yes</td><td style="text-align: left;">Apply APPID</td></tr><tr><td style="text-align: left;">client_secret</td><td style="text-align: left;">string</td><td style="text-align: left;">Yes</td><td style="text-align: left;">Apply APPKEY</td></tr></tbody></table>
+<h2 id="request-address-example"><a href="#request-address-example" class="header-anchor"></a>Request Address Example</h2>
+<div class="relative  rounded-lg text-sm  border bg-kd-gray-1 group  border-gray-200 language-txt"><div class="p-2 absolute top-0 right-0 cursor-pointer z-10"><button class="h-10 w-10 border border-kd-gray-2 bg-white rounded-md opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-center cursor-pointer" title="复制代码"><svg class="w-6 h-6" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="rgba(128,128,128,1)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"></rect><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path></svg></button></div><pre class="text-[16px] leading-relaxed overflow-x-auto " data-language="txt" data-meta="" style="background-color: transparent;"><code>[POST] https://openapi.wps.cn/oauth2/token
+</code></pre></div>
+<h2 id="request-body-example"><a href="#request-body-example" class="header-anchor"></a>Request Body Example</h2>
+<div class="relative  rounded-lg text-sm  border bg-kd-gray-1 group  border-gray-200 language-txt"><div class="p-2 absolute top-0 right-0 cursor-pointer z-10"><button class="h-10 w-10 border border-kd-gray-2 bg-white rounded-md opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-center cursor-pointer" title="复制代码"><svg class="w-6 h-6" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="rgba(128,128,128,1)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"></rect><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path></svg></button></div><pre class="text-[16px] leading-relaxed overflow-x-auto " data-language="txt" data-meta="" style="background-color: transparent;"><code>// Content-Type: application/x-www-form-urlencoded
+// 数据示例
+
+grant_type=refresh_token&amp;refresh_token=eyJh**********&amp;client_id=AK2024*********&amp;client_secret=6*********
+</code></pre></div>
+<h2 id="successful-api-response-body"><a href="#successful-api-response-body" class="header-anchor"></a>Successful API response body</h2>
+<blockquote>
+<p>📌<span class="_text-danger"> <strong>Please note:</strong></span>
+Each <code class="inline-code">access_token</code> The validity period is <code class="inline-code">2 hr</code>, if <code class="inline-code">access_token</code> Not expired and usable until the expiration date <code class="inline-code">expires_in</code> Expired.
+<span class="_text-danger">During actual development integration, the application should maintain <code class="inline-code">access_token</code> Valid State, use the acquired one when calling the interface. <code class="inline-code">access_token</code>Unnecessary and not recommended to request every time. <code class="inline-code">access_token</code>.</span></p>
+</blockquote>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th style="text-align: left;"><strong>Name</strong></th><th style="text-align: left;"><strong>Parameter Type</strong></th><th style="text-align: left;"><strong>Description</strong></th></tr></thead><tbody><tr><td style="text-align: left;">access_token</td><td style="text-align: left;">string</td><td style="text-align: left;">Authorize token</td></tr><tr><td style="text-align: left;">expires_in</td><td style="text-align: left;">integer</td><td style="text-align: left;">Authorize token Valid Duration, Unit: Seconds</td></tr><tr><td style="text-align: left;">refresh_token</td><td style="text-align: left;">string</td><td style="text-align: left;">User Refresh token</td></tr><tr><td style="text-align: left;">refresh_expires_in</td><td style="text-align: left;">string</td><td style="text-align: left;">User Refresh token Valid Duration, Unit: Seconds</td></tr><tr><td style="text-align: left;">token_type</td><td style="text-align: left;">string</td><td style="text-align: left;">token Type, generally as bearer</td></tr></tbody></table>
+<h2 id="interface-failure-response-body"><a href="#interface-failure-response-body" class="header-anchor"></a>Interface Failure Response Body</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th style="text-align: left;"><strong>Name</strong></th><th style="text-align: left;"><strong>Parameter Type</strong></th><th style="text-align: left;"><strong>Description</strong></th></tr></thead><tbody><tr><td style="text-align: left;">code</td><td style="text-align: left;">integer</td><td style="text-align: left;">Error Code: Not 0 Indicate Failure, Reference<a href="https://open.wps.cn" target="_blank" rel="noopener noreferrer">"Status Code Explanation"</a></td></tr><tr><td style="text-align: left;">msg</td><td style="text-align: left;">string</td><td style="text-align: left;">Error Message</td></tr></tbody></table>
+<h2 id="response-body-example"><a href="#response-body-example" class="header-anchor"></a>Response Body Example</h2>
+<div class="relative  rounded-lg text-sm  border bg-kd-gray-1 group  border-gray-200 language-json"><div class="p-2 absolute top-0 right-0 cursor-pointer z-10"><button class="h-10 w-10 border border-kd-gray-2 bg-white rounded-md opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-center cursor-pointer" title="复制代码"><svg class="w-6 h-6" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="rgba(128,128,128,1)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"></rect><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path></svg></button></div><pre class="text-[16px] leading-relaxed overflow-x-auto hljs language-json" data-language="json" data-meta="" style="background-color: transparent;"><code class="hljs language-json"><span class="hljs-comment">// Content-Type: application/json</span>
+
+<span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"access_token"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"eyJhbGciOiJFUzI1N**********HQ_JoHbcrL4mZK9Xxg"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"expires_in"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">7200</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"refresh_token"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"eyJhbGciOiJFUzI1N**********HQ_JoHbcrL4mZK9Xxg"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"refresh_expires_in"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">2592000</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"token_type"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"bearer"</span>
+<span class="hljs-punctuation">}</span>
+</code></pre></div><div class="flex justify-end mt-2"></div></div>

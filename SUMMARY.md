@@ -1,0 +1,203 @@
+- [产品简介](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/introduce.md)
+- API调用说明
+  - [调用流程](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/api-description/flow.md)
+  - [通用参数](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/api-description/noun-description.md)
+  - [签名说明](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/api-description/signature-description.md)
+  - [签名说明（WPS-3）](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/api-description/signature-description-wps-3.md)
+  - [通用错误码](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/api-description/errorcode.md)
+  - [ID转换](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/api-description/id-convert.md)
+- 认证与授权
+  - [认证与授权概述](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/certification-authorization/summary.md)
+  - 用户授权
+    - [用户授权流程](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/certification-authorization/user-authorization/flow.md)
+    - [获取用户信息](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/certification-authorization/user-authorization/user-info.md)
+  - 应用授权
+    - [企业自建应用授权流程](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/certification-authorization/app-authorization/self-authorization-flow.md)
+    - [第三方企业应用授权流程](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/certification-authorization/app-authorization/isv-authorization-flow.md)
+  - 获取访问凭证
+    - [获取用户access_token](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/certification-authorization/get-token/get-user-access-token.md)
+    - [刷新用户access_token](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/certification-authorization/get-token/refresh-user-access-token.md)
+    - [自建应用获取租户的access_token](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/certification-authorization/get-token/selfapp-tenant-access-token.md)
+    - [三方应用获取应用的access_token](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/certification-authorization/get-token/isvapp-app-access-token.md)
+    - [三方应用获取租户的access_token](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/certification-authorization/get-token/isvapp-tenant-access-token.md)
+    - [推送app_ticket](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/certification-authorization/get-token/push-app-ticket.md)
+  - 登录态管理
+    - [用户登出](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/certification-authorization/session-management/user-logout.md)
+- 事件订阅
+- 回调订阅
+- 通讯录
+- 云文档
+  - [云文档业务域概述](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/introduce.md)
+  - 文件异步任务
+    - [获取异步任务信息](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-task/get-file-task.md)
+  - 云盘
+    - [新建驱动盘](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/drive/create-drive.md)
+    - [获取盘列表](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/drive/get-drive-list.md)
+    - [获取盘信息](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/drive/get-drive.md)
+  - 文件（夹）
+    - [新建文件（夹）](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file/create-file.md)
+    - [获取子文件列表](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file/get-file-list.md)
+    - [获取文件信息](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file/get-file-info.md)
+    - [批量获取文件信息](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file/batch-get-file-info.md)
+    - [修改文件元数据信息](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file/update-file.md)
+    - [删除文件](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file/delete-file.md)
+    - [重命名文件（夹）](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file/rename-file.md)
+    - [检查文件名是否已存在](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file/check-file-exist.md)
+    - [批量复制文件（夹）](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file/batch-copy-file.md)
+    - [批量移动文件（夹）](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file/batch-remove-file.md)
+    - [获取文件下载信息](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file/get-file-download.md)
+    - [获取文件路径](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file/get-file-path.md)
+    - [文档内容抽取](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file/get-file-content.md)
+    - [文件搜索](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file/search-file.md)
+    - [批量删除文件(夹)](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file/batch-delete-files-folders.md)
+    - [批量文件下载](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file/batch-download-files.md)
+    - [根据drive_id和file_id获取文件信息](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file/get-file-info-by-id.md)
+    - [获取指定文件版本下载地址](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file/get-version-download-url.md)
+    - [文件另存为](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file/save-as-file.md)
+    - [转让文件拥有者](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file/transfer-file.md)
+    - [查询驱动盘AI搜索状态](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file/query-ai-search-drive-status.md)
+  - 文件版本
+    - [获取文件版本列表](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-version/get-version-list.md)
+    - [获取文件版本信息](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-version/get-version.md)
+    - [更新文件版本信息](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-version/update-version.md)
+  - 文件传输
+    - [请求文件上传信息](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-transfer/get-upload-file.md)
+    - [上传实体文件](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-transfer/upload-file.md)
+    - [提交文件上传完成](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-transfer/complete-upload-file.md)
+    - [分块上传任务初始化](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-transfer/init-multipart-upload-task.md)
+    - [文件秒传](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-transfer/rapid-upload.md)
+    - [中止分块上传任务](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-transfer/abort-multipart-upload-task.md)
+    - [提交分块上传任务](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-transfer/commit-multipart-upload-task.md)
+  - 文件常用
+    - [获取常用列表](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-frequent/get-frequent-list.md)
+  - 文件分享
+    - [开启文件分享](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-link/open-link.md)
+    - [获取分享链接信息](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-link/get-link-info.md)
+    - [修改分享链接属性](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-link/update-link.md)
+    - [取消文件分享](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-link/close-link.md)
+    - [获取接收的分享链接列表](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-link/get-recv-link-list.md)
+    - [获取发送的分享链接列表](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-link/get-send-link-list.md)
+    - [开启文件盘分享](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-link/open-drive-link.md)
+    - [取消文件盘分享](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-link/close-drive-link.md)
+  - 文件权限
+    - [新建文档权限角色](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-permission/create-role.md)
+    - [更新文档权限角色](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-permission/update-role.md)
+    - [删除文档权限角色](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-permission/delete-role.md)
+    - [获取文档权限角色列表](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-permission/roles.md)
+    - [列举文件权限列表](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-permission/list-file-permissions.md)
+    - [批量授权（单个文件）](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-permission/batch-create-fail-permissions.md)
+    - [批量移除授权（单个文件）](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-permission/batch-delete-fail-permissions.md)
+    - [盘批量授权](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-permission/batch-create-drive-permissions.md)
+    - [盘批量移除授权](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-permission/batch-delete-drive-permissions.md)
+    - [获取用户的文件操作权限](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-permission/get-user-file-permissions.md)
+    - [获取文件权限配置项](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-permission/get-permission-settings.md)
+    - [设置文件权限配置项](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/file-permission/post-permission-settings.md)
+  - 回收站管理
+    - [获取回收站文件列表](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/recycle-bin-management/list-files.md)
+    - [获取回收站文件信息](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/recycle-bin-management/get-file-meta.md)
+    - [还原回收站文件](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/recycle-bin-management/restore-file.md)
+    - [批量还原回收站文件](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/recycle-bin-management/batch-restore-files.md)
+    - [删除一级回收站文件](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/recycle-bin-management/delete-file.md)
+    - [一级回收站批量文件删除](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/recycle-bin-management/batch-delete-files.md)
+    - [清空回收站文件](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/recycle-bin-management/clear-files.md)
+    - [二级回收站单文件删除](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/recycle-bin-management/delete-second-deleted-file.md)
+    - [二级回收站批量文件删除](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/recycle-bin-management/batch-delete-second-deleted-files.md)
+  - 团队文档库
+    - [获取团队文档库列表](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/teams-doclib/get-doclib-list.md)
+    - [获取文档库信息](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/teams-doclib/get-doclib.md)
+    - [创建团队文档库](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/teams-doclib/create-doclib.md)
+    - [删除团队文档库](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/teams-doclib/delete-doclib.md)
+    - [搜索团队文档库](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/yundoc/teams-doclib/search-doclib.md)
+- 通用文档处理
+- 协作文件
+- 智能表格
+- 传统表格
+- 多维表格
+  - [多维表格参数说明](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/parameters-description.md)
+  - [获取Schema](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/get-schema.md)
+  - 工作表
+    - [创建工作表](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/sheets/create-sheet.md)
+    - [批量创建工作表](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/sheets/batch-create-sheet.md)
+    - [更新工作表](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/sheets/update-sheet.md)
+    - [删除工作表](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/sheets/delete-sheet.md)
+    - [批量删除工作表](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/sheets/batch-delete-sheet.md)
+  - 视图
+    - [创建视图](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/views/create-view.md)
+    - [更新视图](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/views/update-view.md)
+    - [删除视图](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/views/delete-view.md)
+    - [列出视图](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/views/list-view.md)
+    - [获取视图](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/views/get-view.md)
+  - 分享视图
+    - [打开分享视图](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/share-views/enable-share.md)
+    - [关闭分享视图](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/share-views/disable-share.md)
+    - [查询视图是否开启分享](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/share-views/get-status.md)
+    - [查询分享链接信息](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/share-views/get-link-info.md)
+    - [修改分享权限](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/share-views/update-permission.md)
+    - [查询表单视图是否可以重复提交](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/share-views/get-repeatable.md)
+    - [设置表单视图是否可以重复提交](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/share-views/set-repeatable.md)
+  - 仪表盘
+    - [列出仪表盘](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/dashboards/list-dashboard.md)
+    - [复制仪表盘](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/dashboards/copy-dashboard.md)
+  - 表单
+    - [获取表单元数据](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/forms/get-meta.md)
+    - [更新表单元数据](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/forms/update-meta.md)
+    - [列出表单问题](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/forms/list-fields.md)
+    - [更新表单问题](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/forms/update-fields.md)
+  - 记录
+    - [列举记录](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/records/list-record.md)
+    - [按页列举记录](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/records/list-record-by-page.md)
+    - [检索记录](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/records/search-record.md)
+    - [检索多条记录](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/records/create-view.md)
+    - [创建记录](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/records/create-record.md)
+    - [更新记录](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/records/update-record.md)
+    - [删除记录](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/records/delete-record.md)
+  - 父子记录
+    - [绑定父子记录](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/parent/bind-parent.md)
+    - [解绑父子记录](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/parent/unbind-parent.md)
+    - [查询子记录](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/parent/list-child.md)
+    - [启用父子关系（仅对前端生效）](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/parent/enable-parent.md)
+    - [禁用父子关系（仅对前端生效）](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/parent/disable-parent.md)
+    - [查询父子关系是否禁用（仅对前端生效）](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/parent/parent-status.md)
+  - 字段
+    - [创建字段](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/fields/create-field.md)
+    - [更新字段](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/fields/update-field.md)
+    - [删除字段](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/fields/delete-field.md)
+  - 高级权限
+    - [新增自定义角色](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/content-permission/create-permission.md)
+    - [删除自定义角色](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/content-permission/delete-permission.md)
+    - [更新自定义角色](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/content-permission/update-permission.md)
+    - [获取异步任务结果](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/content-permission/get-task.md)
+    - [列举自定义角色](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/content-permission/list-permission.md)
+    - [批量添加成员](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/content-permission/add-subjects.md)
+    - [批量删除成员](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/content-permission/remove-subjects.md)
+    - [批量更改成员权限](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/content-permission/change-subjects.md)
+    - [列举成员](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/content-permission/list-subjects.md)
+  - webhook
+    - [创建webhook](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/webhook/create-webhook.md)
+    - [删除webhook](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/webhook/delete-webhook.md)
+    - [列举webhook](markdown/open.wps.cn/documents/app-integration-dev/wps365/server/dbsheet/webhook/list-webhook.md)
+- 自动化流程
+- 用户组
+- 消息与会话
+- 邮箱
+- 待办
+- 审批
+- 公告
+- 日历
+- 会议室
+- 应用信息
+- 权益
+- 会议
+- 低代码
+- 打卡
+- 工作台
+- 智能文档库
+- 知识库
+- 数字员工
+- 智能文档
+- WPS协作客户端
+- 订阅号
+- 企业信息
+- 安全管控
+- 图像处理
+- AIPPT

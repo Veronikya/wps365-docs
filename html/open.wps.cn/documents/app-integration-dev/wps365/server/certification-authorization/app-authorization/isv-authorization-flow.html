@@ -1,0 +1,17 @@
+<div class="markdown-body text-kd-md vp-doc relative" data-markdown-rendered="true"><h1 id="third-party-enterprise-application-authorization-process"><a href="#third-party-enterprise-application-authorization-process" class="header-anchor"></a>Third-Party Enterprise Application Authorization Process</h1>
+<p>Third-party enterprise applications obtain application authorization credentials through the following process. access_tokenThe translation rules outlined above are not intended for translation. Please provide the text you would like me to translate in the next message.</p>
+<p>1, in<code class="inline-code">Developer Backend-Permission Request</code>Request the necessary permissions.</p>
+<p>2, in<code class="inline-code">Developer Backend-Events and Callbacks</code>Events Required for Subscription Authorization.</p>
+<ul>
+<li>Subscribe<a href="/documents/app-integration-dev/wps365/server/app/event/get-ticket" data-discover="true">Get app_ticket</a>, used to obtain a dynamic credential issued by the Open Platform.</li>
+<li>Subscribe<a href="/documents/app-integration-dev/wps365/server/app/event/authorize-update" data-discover="true">Application Authorization Status Changed</a>, used to obtain authorized enterprise information.</li>
+</ul>
+<p>3, in<code class="inline-code">Developer Backend-Version Control</code>Create Version and Apply for Release.</p>
+<p>4Call<a href="/documents/app-integration-dev/wps365/server/certification-authorization/get-token/push-app-ticket" data-discover="true">Push app_ticket</a>Interface, Activate Above to Obtain app_ticket Event. The open platform will periodically push app_ticketThe application needs to respond normally and use the latest. app_ticketSee Details<a href="/documents/app-integration-dev/wps365/server/api-description/noun-description" data-discover="true">General Parameter Description</a>.</p>
+<p>5,WPS When the tenant enterprise installs or updates an application version, the application authorization status change event is triggered. The application needs to respond correctly and persistently save. company_id.</p>
+<p>6Please provide the text in the next message for translation, and I will translate it from Simplified Chinese to American English according to the specified rules. 4,5 The steps obtained app_ticket and company_id, Call <a href="/documents/app-integration-dev/wps365/server/certification-authorization/get-token/isvapp-tenant-access-token" data-discover="true">Third-party Application Obtains Tenant'saccess_token</a> Get Application Authorization Credential access_token.</p>
+<p>access_token Valid until 2 Hour(s), re-issue required upon expiration:</p>
+<ul>
+<li>If Original access_token Not expired, original access_token Still usable until the original expiration date.</li>
+<li>Refresh access_token The value and original access_token<strong>Inconsistency</strong>Please pay attention to the distinction.</li>
+</ul><div class="flex justify-end mt-2"></div></div>
